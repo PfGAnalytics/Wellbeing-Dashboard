@@ -857,11 +857,11 @@ var domains_data = {
          },
          "Research and development": {
             importance: "Research and development (R&D) is an essential component of a strong and sustainable economy, investment in R&D helps drive increased innovation, leads to increased productivity and higher levels of economic growth.",
-            base_year: "2020",
+            base_year: "2021",
             AOS: true,
             ci: 1,
-            latest_update: "11-12-2025",
-            next_update: "November 2026",
+            latest_update: "09-12-2026",
+            next_update: "November 2027",
             map_commentary: "",
             data: {
                NI: "INDRESDEVNI",
@@ -873,7 +873,7 @@ var domains_data = {
             telling: {
                improved: "",
                no_change: "",
-               worsened: "There has been a 14.5% decrease in real terms between 2020 and 2024. There has been a real terms decrease of 3.1% in GERD between 2023 and 2024. An improving trend is defined as anything more than a 0.1% increase on the 2020 GERD value; a worsening trend is defined as anything more than a 0.1% decrease on the 2020 GERD value.",
+               worsened: "There has been a 17.0% decrease in real terms between 2021 and 2025. However, there has been a real terms increase of 6.2% in GERD between 2024 and 2025. An improving trend is defined as anything more than a 0.1% increase on the 2021 GERD value; a worsening trend is defined as anything more than a 0.1% decrease on the 2021 GERD value.",
                insufficient: ""
             }
          },
