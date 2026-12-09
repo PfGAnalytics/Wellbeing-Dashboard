@@ -763,7 +763,7 @@ var domains_data = {
             data: {
                NI: "",
                AA: "",
-               LGD: "",
+               LGD: "INDGOODJOBSLGD",
                EQ: "INDGOODJOBSEQ"
             },
             improvement: "increase",
