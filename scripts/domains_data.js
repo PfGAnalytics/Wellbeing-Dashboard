@@ -475,10 +475,10 @@ var domains_data = {
          },
          "Healthy life expectancy (females)": {
             importance: "Healthy life expectancy gives an indication of the extent of good or very good health among the population by providing the average number of years that an individual might expect to live in 'good health' or 'very good health' from birth.",
-            base_year: "2018-20",
+            base_year: "2019-21",
             ci: 1.7,
-            latest_update: "14-01-2026",
-            next_update: "December 2026",
+            latest_update: "15-12-2026",
+            next_update: "December 2027",
             map_commentary: "",
             ni_line: true,
             data: {
@@ -491,16 +491,16 @@ var domains_data = {
             telling: {
                improved: "",
                no_change: "",
-               worsened: "There was a significant decrease in female healthy life expectancy between 2018-20 (62.1 years) and 2022-24 (60.2 years).",
+               worsened: "There was a significant decrease in female healthy life expectancy between 2019-21 (62.7 years) and 2023-25 (60.4 years).",
                insufficient: ""
             }
          },
          "Healthy life expectancy (males)": {
             importance: "Healthy life expectancy gives an indication of the extent of good or very good health among the population by providing the average number of years that an individual might expect to live in 'good health' or 'very good health' from birth.",
-            base_year: "2018-20",
-            ci: 1.7,
-            latest_update: "14-01-2026",
-            next_update: "December 2026",
+            base_year: "2019-21",
+            ci: 1.8,
+            latest_update: "15-12-2026",
+            next_update: "December 2027",
             map_commentary: "",
             ni_line: true,
             data: {
@@ -512,8 +512,8 @@ var domains_data = {
             improvement: "increase",
             telling: {
                improved: "",
-               no_change: "There was no significant change in male healthy life expectancy between 2018-20 (60.1 years) and 2022-24 (59.3 years).",
-               worsened: "",
+               no_change: "",
+               worsened: "There was a significant decrease in male healthy life expectancy between 2019-21 (60.6 years) and 2023-25 (58.2 years).",
                insufficient: ""
             }
          },
