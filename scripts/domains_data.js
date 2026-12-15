@@ -265,8 +265,8 @@ var domains_data = {
             base_year: "2019/20",
             AOS: true,
             ci: "0.5c",
-            latest_update: "13-01-2026",
-            next_update: "November 2026",
+            latest_update: "16-12-2026",
+            next_update: "November 2027",
             map_commentary: "",
             data: {
                NI: "INDRECWSTENI",
@@ -277,7 +277,7 @@ var domains_data = {
             improvement: "increase",
             telling: {
                improved: "This commentary is a placeholder.",
-               no_change: "During 2024/25, half (51.0 per cent) of the household waste collected by NI councils was reused, recycled or composted. The household waste recycling rate increased from 27.7 per cent in 2006/07 to a high of 51.9 per cent in 2019/20.",
+               no_change: "During 2025/26, half (51.3 per cent) of the household waste collected by NI councils was reused, recycled or composted. The household waste recycling rate increased from 27.7 per cent in 2006/07 to a high of 51.9 per cent in 2019/20.",
                worsened: "This commentary is a placeholder.",
                insufficient: ""
             }
@@ -912,7 +912,7 @@ var domains_data = {
             base_year: "2021/22",
             ci: 1.1,
             latest_update: "29-10-2025",
-            next_update: "November 2026",
+            next_update: "January 2027",
             map_commentary: "",
             ni_line: true,
             data: {
@@ -952,7 +952,7 @@ var domains_data = {
             base_year: "2021/22",
             ci: 1.3,
             latest_update: "29-10-2025",
-            next_update: "November 2026",
+            next_update: "January 2027",
             map_commentary: "",
             ni_line: true,
             data: {
@@ -1018,7 +1018,7 @@ var domains_data = {
             base_year: "2021/22",
             ci: 1.2,
             latest_update: "29-10-2025",
-            next_update: "November 2026",
+            next_update: "January 2027",
             map_commentary: "",
             ni_line: true,
              data: {
@@ -1257,8 +1257,8 @@ var domains_data = {
             importance: "Integrity of the media is important in ensuring that people can access reliable information about matters of public interest that impact them. Trust in the media contributes to democratic wellbeing which can impact directly on personal wellbeing.",
             base_year: "2021",
             ci: 4,
-            latest_update: "12-06-2026",
-            next_update: "December 2026",
+            latest_update: "16-12-2026",
+            next_update: "September 2027",
             map_commentary: "",
             ni_line: true,
             data: {
@@ -1279,8 +1279,8 @@ var domains_data = {
             importance: "Trust in elected representatives is central to a functioning, democratic society.  Lack of trust in elected representatives can discourage people from democratic participation and people can feel as though they do not have a voice in decisions that affect them.  This in turn can influence wellbeing.",
             base_year: "2021",
             ci: 3.8,
-            latest_update: "12-06-2026",
-            next_update: "December 2026",
+            latest_update: "16-12-2026",
+            next_update: "September 2027",
             map_commentary: "",
             ni_line: true,
             data: {
