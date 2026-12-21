@@ -427,7 +427,7 @@ var domains_data = {
             base_year: "2019",
             ci: 2.7,
             latest_update: "16-05-2024",
-            next_update: "December 2026",
+            next_update: "January 2027",
             map_commentary: "",
             ni_line: true,
             data: {
@@ -522,7 +522,7 @@ var domains_data = {
             base_year: "2021/22",
             ci: 1.4,
             latest_update: "13-05-2026",
-            next_update: "December 2026",
+            next_update: "January 2027",
             map_commentary: "",
             ni_line: true,
             data: {
@@ -797,7 +797,7 @@ var domains_data = {
             base_year: "2021",
             ci: 1,
             latest_update: "20-02-2026",
-            next_update: "December 2026",
+            next_update: "January 2027",
             map_commentary: "",
             data: {
                NI: "INDINTREPNI",
